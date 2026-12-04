@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "icone": "clinic",
+    "titulo": "Desenvolvimento de clínicas e franquias",
+    "resumo": "Acompanho cada conta de perto para transformar potencial em crescimento consistente, unidade por unidade."
+  },
+  {
+    "id": 2,
+    "icone": "sell",
+    "titulo": "Sell-in e sell-out",
+    "resumo": "Olho para as duas pontas: o que entra na clínica e o que realmente chega ao paciente."
+  },
+  {
+    "id": 3,
+    "icone": "people",
+    "titulo": "Treinamento da linha de frente",
+    "resumo": "Preparo quem atende para conduzir cada conversa com mais segurança, escuta e conversão."
+  },
+  {
+    "id": 4,
+    "icone": "bulb",
+    "titulo": "Mentorias técnicas",
+    "resumo": "Conecto clínicas a especialistas para elevar a técnica e a confiança de toda a equipe."
+  },
+  {
+    "id": 5,
+    "icone": "layers",
+    "titulo": "Protocolos associados",
+    "resumo": "Ajudo a estruturar protocolos que fazem sentido para o paciente e aumentam o ticket médio."
+  },
+  {
+    "id": 6,
+    "icone": "network",
+    "titulo": "Parcerias e networking",
+    "resumo": "Aproximo pessoas e marcas que crescem melhor juntas. Relacionamento é um ativo de longo prazo."
+  }
+]
