@@ -1,0 +1,8 @@
+# Mantém o fim de linha LF em qualquer sistema (o Prettier do projeto exige LF)
+* text=auto eol=lf
+
+# Imagens são binárias
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
